@@ -1,0 +1,10 @@
+* {
+    bg: #000000;
+    bg-alpha: #EA000000;
+    fg: #ffffff;
+    main: #622abb;
+    light: #8251ec;
+    accent: #80ba27;
+    rad: 8px;
+    b-size: 3px;
+}
